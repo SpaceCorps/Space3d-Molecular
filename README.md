@@ -1,10 +1,15 @@
-# Space3d-Molecular
+# Space3d-Molecular: molecular dynamics and electron emission simulation in Rust
 
-Molecular dynamics and electron-emission physics from SpaceCorps, built on the
-[Space3d](https://github.com/SpaceCorps) engine: how atoms interact, what energies they carry,
+[![Docs and examples: MIT](https://img.shields.io/badge/docs%20%26%20examples-MIT-blue)](LICENSE)
+[![Engines: PolyForm Shield](https://img.shields.io/badge/engines-PolyForm%20Shield%201.0.0-lightgrey)](#license)
+
+Molecular dynamics and electron-emission physics from SpaceCorps, with a live 3D viewer built on the
+[Space3d](https://github.com/SpaceCorps/Space3d) engine: how atoms interact, what energies they carry,
 and how electrons leave hot, field-loaded surfaces, computed fast and watched live.
 
 ![Copper crystal in the live viewer](assets/molviewer-cu.png)
+
+[Install](#install) · [Emission API](#electron-emission-api-in-30-seconds) · [Molecular dynamics](#molecular-dynamics-in-30-seconds) · [Performance](#performance) · [Validation](#validation)
 
 This repository holds the **public interface**: install instructions, API reference, input
 formats, report formats and runnable client examples. The engines are distributed as Rust crates
@@ -161,6 +166,13 @@ lattice. In the example the apex reaches about 12 V/nm, emits about 43 µA and h
 
 Please report documentation issues and API questions in this repository's issue tracker.
 
+## Related projects
+
+- [Space3d](https://github.com/SpaceCorps/Space3d): cross-platform 3D game engine in Rust
+- [SpaceCorps 2027](https://github.com/SpaceCorps/play): the space MMO built on Space3d
+
+Built by [SpaceCorps](https://spacecorps.tech). More projects: [github.com/SpaceCorps](https://github.com/SpaceCorps).
+
 ## License
 
 - **spacemd, spaceemit and spacetip** (crates and binaries from the registry): [PolyForm Shield License
@@ -168,4 +180,5 @@ Please report documentation issues and API questions in this repository's issue 
   commercial included: build on them, embed them, ship products with them. You may not use them to
   provide a product that competes with them or with SpaceCorps products built on them.
 - **Documentation and examples in this repository:** MIT (see [LICENSE](LICENSE)).
-- **molviewer** and the Space3d engine are proprietary and not distributed.
+- **molviewer** is proprietary and not distributed.
+- The **[Space3d](https://github.com/SpaceCorps/Space3d) engine** is a separate open-source project under Apache-2.0.
