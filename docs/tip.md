@@ -7,7 +7,7 @@ field into emission current and Nottingham heat per atom. That heat goes back in
 together with resistive (Joule) heating and heat conduction to the substrate. You watch the
 current rise, the apex heat up, and, in the thermionic regime, Nottingham cooling take over.
 
-![Cu nanotip in molviewer, coloured by local temperature](../assets/molviewer-tip.png)
+![Illustration of electron emission as the field increases](../assets/emission.gif)
 
 ## Run it
 
