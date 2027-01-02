@@ -7,9 +7,9 @@ Molecular dynamics and electron-emission physics from SpaceCorps, with a live 3D
 [Space3d](https://github.com/SpaceCorps/Space3d) engine: how atoms interact, what energies they carry,
 and how electrons leave hot, field-loaded surfaces, computed fast and watched live.
 
-![Electron emission intensifies as the field at a copper nanotip increases](assets/emission.gif)
+![Copper atoms in molviewer as the thermostat rises and the energy plot climbs](assets/heat-copper.gif)
 
-*Field emission from a copper nanotip, illustrated at increasing field strengths.*
+*In molviewer, the thermostat rises from 300 K to 2,700 K. Watch the energy plot climb as the 2,048 copper atoms heat up.*
 
 [Install](#install) · [Emission API](#electron-emission-api-in-30-seconds) · [Molecular dynamics](#molecular-dynamics-in-30-seconds) · [Performance](#performance) · [Validation](#validation)
 
@@ -23,7 +23,7 @@ is not in this repository.
 | **spacemd** | molecular dynamics engine: crystals, liquids, ionic solids, metals, water; full energy and thermodynamic reports | [input format](docs/md-input.md) · [reports](docs/md-reports.md) · [examples](examples/md) |
 | **spaceemit** | thermal-field electron emission as an HTTP/JSON API: current density, Nottingham heat, energy spectra, barrier, transmission, I–V fitting | [API reference](docs/emission-api.md) · [OpenAPI](docs/openapi.yaml) · [client examples](examples/emission) |
 | **spacetip** | the two combined: a metal nanotip under a strong field, heated by its own electron emission (MD + field solve + per-atom emission + heat) | [guide](docs/tip.md) · [examples](examples/md/tip.json) |
-| **molviewer** | live 3-D view of a running simulation (Space3d, GPU-instanced), with an energy panel and thermostat and field controls | [screenshots](assets) |
+| **molviewer** | live 3-D view of a running simulation (Space3d, GPU-instanced), with an energy panel and thermostat and field controls | [animation](assets/heat-copper.gif) |
 
 ## Install
 
@@ -124,6 +124,10 @@ spacemd run argon.json               # → thermo.csv, report.json, summary.md, 
 Sample output: [`examples/md/sample-output/summary.md`](examples/md/sample-output/summary.md).
 
 ## Emission-heated nanotip in 30 seconds
+
+![Electron emission grows from a few particles to a plume as the field reaches 12 V/nm](assets/field-sweep.gif)
+
+*Field emission from a copper nanotip, illustrated at increasing field strengths.*
 
 ```sh
 spacemd example tip > tip.json   # 27k-atom Cu tip under 4 V/nm
