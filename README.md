@@ -7,7 +7,9 @@ Molecular dynamics and electron-emission physics from SpaceCorps, with a live 3D
 [Space3d](https://github.com/SpaceCorps/Space3d) engine: how atoms interact, what energies they carry,
 and how electrons leave hot, field-loaded surfaces, computed fast and watched live.
 
-![Copper crystal in the live viewer](assets/molviewer-cu.png)
+![Electron emission intensifies as the field at a copper nanotip increases](assets/emission.gif)
+
+*Field emission from a copper nanotip, illustrated at increasing field strengths.*
 
 [Install](#install) · [Emission API](#electron-emission-api-in-30-seconds) · [Molecular dynamics](#molecular-dynamics-in-30-seconds) · [Performance](#performance) · [Validation](#validation)
 
@@ -127,8 +129,6 @@ Sample output: [`examples/md/sample-output/summary.md`](examples/md/sample-outpu
 spacemd example tip > tip.json   # 27k-atom Cu tip under 4 V/nm
 spacemd tip tip.json             # → current, fields, Nottingham/Joule power, tip temperatures over time
 ```
-
-![Field-emitting Cu nanotip, coloured by local temperature](assets/molviewer-tip.png)
 
 A molecular-dynamics copper tip gets its surface field from an electrostatic solve. Its emission
 current and Nottingham heat come from spaceemit, atom by atom, and that heat flows back into the
